@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.write("""
-# sales model
-below are our sales model
-""")
+username =st.text_input('Enter your username')
+password = st.text_input('Enter your password')
+
+st.button('Click Me!')
